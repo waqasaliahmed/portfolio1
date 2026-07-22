@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+.pnpm-debug.log*
+yarn.lock
+
+# Build output
+dist/
+build/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Local / IDE configs
+.vscode/
+.idea/
+.local/
+
+
+# Logs
+*.log
+
+# Archives
+*.tar.gz
