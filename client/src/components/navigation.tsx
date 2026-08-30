@@ -25,12 +25,12 @@ export default function Navigation() {
   return (
     <nav
       className={`fixed top-0 w-full z-50 transition-all duration-300 ${
-        isScrolled ? "bg-dark-950/95 backdrop-blur-md" : "bg-transparent"
-      } border-b border-primary-500/20`}
+        isScrolled ? "bg-white/85 backdrop-blur-md shadow-sm" : "bg-transparent"
+      } border-b border-zinc-200/80`}
     >
       <div className="max-w-7xl mx-auto px-6 py-4">
         <div className="flex justify-between items-center">
-          <div className="text-xl font-bold bg-gradient-to-r from-primary-500 to-cyan-400 bg-clip-text text-transparent">
+          <div className="text-xl font-bold bg-gradient-to-r from-primary-500 to-cyan-500 bg-clip-text text-transparent">
             Waqas Ali
           </div>
 
@@ -39,7 +39,6 @@ export default function Navigation() {
             {[
               { label: "Home", id: "home" },
               { label: "About", id: "about" },
-              { label: "Education", id: "education" },
               { label: "Skills", id: "skills" },
               { label: "Projects", id: "projects" },
               { label: "Goals", id: "goals" },
@@ -48,7 +47,7 @@ export default function Navigation() {
               <button
                 key={item.id}
                 onClick={() => scrollToSection(item.id)}
-                className="text-gray-300 hover:text-primary-500 transition-colors duration-300"
+                className="text-zinc-700 hover:text-primary-600 font-medium transition-colors duration-300"
                 data-testid={`nav-${item.id}`}
               >
                 {item.label}
@@ -58,7 +57,7 @@ export default function Navigation() {
 
           {/* Mobile Menu Button */}
           <button
-            className="md:hidden text-2xl text-gray-300 hover:text-primary-500 transition-colors"
+            className="md:hidden text-2xl text-zinc-700 hover:text-primary-600 transition-colors"
             onClick={() => setIsMenuOpen(!isMenuOpen)}
             data-testid="mobile-menu-toggle"
           >
@@ -68,11 +67,10 @@ export default function Navigation() {
 
         {/* Mobile Navigation Menu */}
         {isMenuOpen && (
-          <div className="md:hidden mt-4 py-4 bg-dark-950/95 backdrop-blur-md rounded-lg">
+          <div className="md:hidden mt-4 py-4 bg-white/95 backdrop-blur-md border border-zinc-200 shadow-lg rounded-lg">
             {[
               { label: "Home", id: "home" },
               { label: "About", id: "about" },
-              { label: "Education", id: "education" },
               { label: "Skills", id: "skills" },
               { label: "Projects", id: "projects" },
               { label: "Goals", id: "goals" },
@@ -81,7 +79,7 @@ export default function Navigation() {
               <button
                 key={item.id}
                 onClick={() => scrollToSection(item.id)}
-                className="block w-full text-left px-4 py-2 text-gray-300 hover:text-primary-500 hover:bg-primary-500/10 transition-colors"
+                className="block w-full text-left px-4 py-2 text-zinc-700 hover:text-primary-600 hover:bg-primary-50/50 transition-colors"
                 data-testid={`mobile-nav-${item.id}`}
               >
                 {item.label}

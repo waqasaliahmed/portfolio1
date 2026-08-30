@@ -4,24 +4,24 @@
 @tailwind utilities;
 
 :root {
-  --background: hsl(240 10% 3.9%);
-  --foreground: hsl(0 0% 98%);
-  --card: hsl(240 10% 3.9%);
-  --card-foreground: hsl(0 0% 98%);
-  --popover: hsl(240 10% 3.9%);
-  --popover-foreground: hsl(0 0% 98%);
+  --background: hsl(40 20% 98%);
+  --foreground: hsl(240 10% 3.9%);
+  --card: hsl(0 0% 100%);
+  --card-foreground: hsl(240 10% 3.9%);
+  --popover: hsl(0 0% 100%);
+  --popover-foreground: hsl(240 10% 3.9%);
   --primary: hsl(263 70% 50%);
   --primary-foreground: hsl(0 0% 98%);
-  --secondary: hsl(240 3.7% 15.9%);
-  --secondary-foreground: hsl(0 0% 98%);
-  --muted: hsl(240 3.7% 15.9%);
-  --muted-foreground: hsl(240 5% 64.9%);
-  --accent: hsl(240 3.7% 15.9%);
-  --accent-foreground: hsl(0 0% 98%);
-  --destructive: hsl(0 62.8% 30.6%);
+  --secondary: hsl(240 4.8% 95.9%);
+  --secondary-foreground: hsl(240 5.9% 10%);
+  --muted: hsl(240 4.8% 95.9%);
+  --muted-foreground: hsl(240 3.8% 46.1%);
+  --accent: hsl(240 4.8% 95.9%);
+  --accent-foreground: hsl(240 5.9% 10%);
+  --destructive: hsl(0 84.2% 60.2%);
   --destructive-foreground: hsl(0 0% 98%);
-  --border: hsl(240 3.7% 15.9%);
-  --input: hsl(240 3.7% 15.9%);
+  --border: hsl(240 5.9% 90%);
+  --input: hsl(240 5.9% 90%);
   --ring: hsl(263 70% 50%);
   --chart-1: hsl(263 70% 50%);
   --chart-2: hsl(173 58% 39%);
@@ -30,18 +30,18 @@
   --chart-5: hsl(27 87% 67%);
   --radius: 0.75rem;
   
-  /* Custom dark theme colors */
-  --dark-50: hsl(240 9% 89%);
-  --dark-100: hsl(240 5% 84%);
-  --dark-200: hsl(240 6% 90%);
-  --dark-300: hsl(240 5% 65%);
-  --dark-400: hsl(240 4% 46%);
-  --dark-500: hsl(240 4% 36%);
-  --dark-600: hsl(240 5% 26%);
-  --dark-700: hsl(240 5% 18%);
-  --dark-800: hsl(240 4% 12%);
-  --dark-900: hsl(240 6% 8%);
-  --dark-950: hsl(240 10% 3.9%);
+  /* Custom dark theme colors mapped to light theme values */
+  --dark-50: hsl(240 10% 3.9%);
+  --dark-100: hsl(240 5% 15%);
+  --dark-200: hsl(240 5% 26%);
+  --dark-300: hsl(240 4% 46%);
+  --dark-400: hsl(240 5% 65%);
+  --dark-500: hsl(240 6% 90%);
+  --dark-600: hsl(240 5% 84%);
+  --dark-700: hsl(240 9% 89%);
+  --dark-800: hsl(0 0% 100%);
+  --dark-900: hsl(240 4.8% 95.9%);
+  --dark-950: hsl(40 20% 98%);
   
   /* Primary purple colors */
   --primary-50: hsl(270 100% 98%);
@@ -159,11 +159,11 @@
 }
 
 ::-webkit-scrollbar-track {
-  background: var(--dark-900);
+  background: var(--background);
 }
 
 ::-webkit-scrollbar-thumb {
-  background: var(--primary-600);
+  background: var(--primary-400);
   border-radius: 4px;
 }
 
@@ -185,5 +185,14 @@
 @layer utilities {
   .border-border {
     border-color: hsl(var(--border));
+  }
+  /* Hide scrollbar for Chrome, Safari and Opera */
+  .scrollbar-none::-webkit-scrollbar {
+    display: none;
+  }
+  /* Hide scrollbar for IE, Edge and Firefox */
+  .scrollbar-none {
+    -ms-overflow-style: none;  /* IE and Edge */
+    scrollbar-width: none;  /* Firefox */
   }
 }

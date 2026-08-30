@@ -24,7 +24,7 @@ export default function GoalsSection() {
   ];
 
   return (
-    <section id="goals" className="py-20 bg-dark-800">
+    <section id="goals" className="py-20 bg-white">
       <div className="max-w-7xl mx-auto px-6">
         {/* Heading */}
         <motion.div
@@ -49,16 +49,16 @@ export default function GoalsSection() {
               whileInView={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.8, delay: index * 0.3 }}
               viewport={{ once: true }}
-              className="text-center p-8 bg-gradient-to-br from-primary-500/10 to-cyan-400/10 rounded-2xl border border-primary-500/20 hover:border-primary-500/40 transition-all duration-300 transform hover:scale-105"
+              className="text-center p-8 bg-zinc-50 rounded-2xl border border-zinc-200 hover:border-primary-500/40 hover:shadow-lg transition-all duration-300 transform hover:scale-[1.03]"
               data-testid={`goal-${goal.title.toLowerCase().replace(/\s+/g, "-")}`}
             >
               <div className="mb-6">
-                <goal.icon className="text-primary-400 mx-auto mb-4" size={48} />
-                <h3 className="text-2xl font-bold text-primary-400 mb-4">
+                <goal.icon className="text-primary-600 mx-auto mb-4" size={48} />
+                <h3 className="text-2xl font-bold text-primary-600 mb-4">
                   {goal.title}
                 </h3>
               </div>
-              <p className="text-gray-300 leading-relaxed">{goal.description}</p>
+              <p className="text-zinc-700 leading-relaxed">{goal.description}</p>
             </motion.div>
           ))}
         </div>
@@ -71,7 +71,7 @@ export default function GoalsSection() {
           transition={{ duration: 1, delay: 1 }}
           viewport={{ once: true }}
         >
-          <p className="text-xl text-gray-300 mb-8 max-w-4xl mx-auto leading-relaxed">
+          <p className="text-xl text-zinc-700 mb-8 max-w-4xl mx-auto leading-relaxed">
             My long-term goal is to keep building interactive frontend products,
             master modern React ecosystems, and create experiences that are fast,
             accessible, and genuinely useful.
